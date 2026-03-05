@@ -1,0 +1,39 @@
+# 账号数据（敏感）
+result_this/accounts.json
+result_this/accounts.json.bak
+result_this/accounts.txt
+result_this/failures.txt
+
+# Go binary
+this2api
+this2api.exe
+*.exe~
+
+# Database
+data/
+*.db
+
+# Frontend build output
+web/dist/
+web/node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config files with secrets
+config.yaml
+.env

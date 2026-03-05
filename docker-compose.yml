@@ -1,0 +1,11 @@
+services:
+  this2api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - THIS2API_AUTH_SECRET_KEY=change-me-to-random-string
+      - THIS2API_AUTH_ADMIN_PASSWORD=admin123
+    restart: unless-stopped

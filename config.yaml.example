@@ -1,0 +1,31 @@
+server:
+  host: "0.0.0.0"
+  port: 8000
+
+auth:
+  secret_key: "change-me-to-random-string"
+  admin_password: "admin"
+
+database:
+  path: "data/this2api.db"
+
+thisorthis:
+  api_base: "https://8zfv9zcp4l.execute-api.us-east-1.amazonaws.com/prod-v2"
+  cognito_pool_id: "us-east-1_mlWdLBCf2"
+  cognito_client_id: "iaq2a4mim5ksrltc5p4sa75f4"
+  cognito_region: "us-east-1"
+  auto_detect: true
+  poll_max_retries: 150
+  poll_interval_secs: 2
+  http_timeout_secs: 120
+  continuation_threshold: 3800
+  max_continuations: 10
+  continuation_timeout_secs: 600
+  anti_truncation: false
+
+pool:
+  max_fail_count: 3
+  cooldown_seconds: 259200
+  quota_check_interval: "30m"
+  token_refresh_interval: "50m"
+  scheduling_mode: "deplete_first"
